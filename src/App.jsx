@@ -83,7 +83,7 @@ export default function App() {
         <p>Just you, me, a video call, some good conversations, a little music and a few moments to make the distance feel a little smaller.</p>
         <p className="question">So, my favourite human…<br/><em>Will you be my date tonight?</em></p></div>
       <div className="choices"><button className="yes" onClick={accept}>YESSS! I’M YOUR DATE <span>♥</span></button><button className="later" onClick={() => { setLater(true); setAccepted(false); }}>Can we pick another time? 🥺</button></div>
-      {accepted && <div className="response" role="status"><img src={yesGif} alt="A happy animated response"/><div><span className="eyebrow">YOU MADE MY DAY</span><h3>YAYYYYY! 🥹❤️</h3><p>You’ve just made your favourite human very happy.</p><p>I cannot wait to spend this little evening with you, Mpho.</p></div></div>}
+      {accepted && <div className="response" role="status"><img src={yesGif} alt="A happy animated response" loading="lazy" decoding="async"/><div><span className="eyebrow">YOU MADE MY DAY</span><h3>YAYYYYY! 🥹❤️</h3><p>You’ve just made your favourite human very happy.</p><p>I cannot wait to spend this little evening with you, Mpho.</p></div></div>}
       {later && <div className="later-response" role="status">That’s okay, my favourite person. Your company is worth waiting for. Let’s find our little moment. ❤️</div>}
     </section>
 
